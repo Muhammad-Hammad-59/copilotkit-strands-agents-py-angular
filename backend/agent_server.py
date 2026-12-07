@@ -45,7 +45,10 @@ async def health() -> dict[str, str]:
 
 
 app.mount("/default", create_strands_app(agui_agent, "/"))  # CHANGED: doc mounts it at "/"
-app.mount("/subagents", create_strands_app(build_showcase_agent(), "/"))  # CHANGED: Sub-agents page agent
+try:
+    app.mount("/subagents", create_strands_app(build_showcase_agent(), "/"))  # CHANGED: Sub-agents page agent
+except RuntimeError as exc:  # HARNESS: the showcase agent refuses to start without OPENAI_API_KEY; keep /default and /health up (smoke runs keyless)
+    print(f"/subagents not mounted: {exc}", flush=True)
 
 if __name__ == "__main__":
     import uvicorn
