@@ -34,7 +34,7 @@ export const appConfig: ApplicationConfig = {
     provideClientHydration(),
     // quickstart : connect to copilot runtime start
     provideCopilotKit({
-      runtimeUrl: 'http://localhost:8270/api/copilotkit', // CHANGED: doc says :8200, runtime runs on 8270 (harness port)
+      runtimeUrl: 'http://localhost:8750/api/copilotkit', // CHANGED: doc says :8200, runtime runs on 8750 (harness port)
       // a2ui : recover incomplete streams start
       a2ui: {
         recovery: { showAfterMs: 2_000, showAfterAttempts: 2 },

@@ -3,7 +3,7 @@
  * (`readDelegations`, `subAgentRendererConfig`, `SubAgentName`, `this.agentId`, `this.feature` are never
  * defined; kept verbatim in doc-verbatim/multi-agent-subagents/), so this delegation log is written by the
  * harness: it reads the `delegations` slot of the "subagents" agent's state, the slot the page's verbatim
- * agent.py writes (backend/showcase/agents/agent.py, served by backend/agent_server.py on 8271 at /subagents).
+ * agent.py writes (backend/showcase/agents/agent.py, served by backend/agent_server.py on 8751 at /subagents).
  */
 import { Component, computed } from '@angular/core';
 import { CopilotChat, injectAgentStore } from '@copilotkit/angular';

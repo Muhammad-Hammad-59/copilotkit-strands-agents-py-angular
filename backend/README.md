@@ -1,7 +1,7 @@
 # Backend: AWS Strands (Python) over AG-UI
 
 The agent server of the harness: `agent_server.py` (FastAPI) serves one AG-UI endpoint per agent with
-`ag_ui_strands.create_strands_app`, on port 8271 (the docs use 8000).
+`ag_ui_strands.create_strands_app`, on port 8751 (the docs use 8000).
 
 | Path | What |
 |---|---|

@@ -21,8 +21,8 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 - Ports (never 3000 / 8000):
   - **4270**: frontend (ng serve)
   - **4271**: ng serve for frontend-headless/ (Headless UI page only)
-  - **8270**: Copilot Runtime (frontend/server.ts), /threads mount
-  - **8271**: Strands agent server (backend/agent_server.py, FastAPI), one AG-UI endpoint per agent
+  - **8750**: Copilot Runtime (frontend/server.ts), /threads mount
+  - **8751**: Strands agent server (backend/agent_server.py, FastAPI), one AG-UI endpoint per agent
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - Built from the openai-agents-python/angular reference; the agent backend is Python (`strands-agents[openai]` + `ag-ui-strands`, FastAPI), started with `uv run`.
 - The doc's ports 4200 / 8200 / 8000 are overridden (QA-RULES §4).

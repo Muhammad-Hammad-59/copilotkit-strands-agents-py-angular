@@ -5,8 +5,8 @@ QA harness for https://docs.copilotkit.ai/angular/strands. Every reachable doc p
 ## Layout
 
 ```
-backend/            Strands agent server over AG-UI (FastAPI, 8271): agent_server.py, showcase/ (verbatim showcase agents)
-frontend/           Angular 22 app (ng serve, 4270), one route per doc page; Copilot Runtime frontend/server.ts (8270)
+backend/            Strands agent server over AG-UI (FastAPI, 8751): agent_server.py, showcase/ (verbatim showcase agents)
+frontend/           Angular 22 app (ng serve, 4270), one route per doc page; Copilot Runtime frontend/server.ts (8750)
 frontend/doc-verbatim/  doc snippets kept as published that don't compile, outside src/ so the other pages build
 frontend-headless/  the Headless UI page alone (ng serve, 4271): its code fails to compile (TS2739 with today's packages)
 autorecorder/       clip recorder (config/pages.config.ts, actions/); films only ✅ pages

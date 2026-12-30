@@ -1,4 +1,4 @@
-# ADDED: the Strands agent server of this harness (port 8271; the docs use 8000).
+# ADDED: the Strands agent server of this harness (port 8751; the docs use 8000).
 # The Angular quickstart (docs.copilotkit.ai/angular/strands, "Connect the selected agent backend")
 # shows no agent: it sends the reader to the Copilot Runtime guide, whose examples are TypeScript
 # runtime routes. The team status document tests it as "Existing Agent": the reader brings a Strands
@@ -53,4 +53,4 @@ except RuntimeError as exc:  # HARNESS: the showcase agent refuses to start with
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", "8271")))  # CHANGED: doc port 8000
+    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", "8751")))  # CHANGED: doc port 8000

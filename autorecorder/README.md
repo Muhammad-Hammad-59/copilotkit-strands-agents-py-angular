@@ -22,7 +22,7 @@ Every server must be up first — the recorder refuses to start otherwise, becau
 a video of a dead page is worse than no video.
 
 ```bash
-bash start-all.sh     # agent server :8271, Copilot Runtime :8270, ng serve :4270, headless app :4271
+bash start-all.sh     # agent server :8751, Copilot Runtime :8750, ng serve :4270, headless app :4271
 ```
 
 Then:
